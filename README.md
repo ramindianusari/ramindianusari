@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ramindi Abeysekara</h1>
 <h3 align="center">A passionate web developer from Sri Lanka</h3>
-<img align="right" alt="Coding" width="400" src="https://giphy.com/stickers/mrurbinaco-mr-urbina-office-paTz7UZbPfTZFRYnnB">
+<img align="right" alt="Coding" width="400" src="[https://giphy.com/stickers/mrurbinaco-mr-urbina-office-paTz7UZbPfTZFRYnnB](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8F9uEdopyk4WujWaYzgoX5BFptEut4qwzjbSAZpIpeA&s=10)">
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ramindianusari&label=Profile%20views&color=0e75b6&style=flat" alt="ramindianusari" /> </p>
