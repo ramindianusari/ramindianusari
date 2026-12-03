@@ -1,28 +1,109 @@
-<h1 align="center">Hi 👋, I'm Ramindi Abeysekara</h1>
-<h3 align="center">A passionate web developer from Sri Lanka</h3>
-<img align="right" alt="Coding" width="400" src="[https://giphy.com/stickers/mrurbinaco-mr-urbina-office-paTz7UZbPfTZFRYnnB](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8F9uEdopyk4WujWaYzgoX5BFptEut4qwzjbSAZpIpeA&s=10)">
+
+<!-- HEADER -->
+<div align="center">
+
+<h1>Hi 👋, I'm Ramindi Abeysekara</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Information+Systems+Undergraduate;Aspiring+Software+Engineer;Aspiring+Data+Analyst;Interested+in+Project+Management;Always+Learning+and+Growing" />
+
+</div>
+
+---
 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ramindianusari&label=Profile%20views&color=0e75b6&style=flat" alt="ramindianusari" /> </p>
+## 👩‍💻 About Me
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ramindianusari" alt="ramindianusari" /></a> </p>
+Hi! I'm **Ramindi Abeysekara**, an Information Systems undergraduate at Sabaragamuwa University of Sri Lanka.
 
+I'm passionate about technology, problem-solving, data-driven decisions and project coordination.
 
-- 🌱 I’m currently learning **nextjs**
-  
-- 📫 How to reach me **anusariramindi@gmail.com**
-<hr>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/ramindi abeysekara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ramindi abeysekara" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/ramindi357" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="ramindi357" height="30" width="40" /></a>
+- 🎓 Information Systems Undergraduate
+- 💻 Interested in Software Engineering and Application Development
+- 📊 Exploring Data Analytics and Data Visualization
+- 📋 Interested in Project Management and Team Collaboration
+- 🌱 Continuously learning new technologies and improving my skills
+- 🎯 Open to internship opportunities and professional growth
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js,dart,c,html,css" />
 </p>
-<hr>
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ramindianusari&show_icons=true&locale=en&layout=compact" alt="ramindianusari" /></p>
+### Databases & Data Analytics
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ramindianusari&show_icons=true&locale=en" alt="ramindianusari" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+</p>
 
+### Development Tools
 
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,idea,androidstudio,git,github,docker,figma" />
+</p>
+
+### Professional Interests
+
+- Software Development
+- Data Collection & Preprocessing
+- Data Visualization & Reporting
+- Project Planning & Coordination
+- Team Collaboration
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ramindianusari&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramindianusari&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=ramindianusari&theme=github-dark-blue&hide_border=true" width="70%" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ramindi-abeysekara-5b185a349/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://medium.com/@ramindi357">
+<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" />
+</a>
+
+<a href="https://ramindianusari.github.io/Ramindi-portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-21262D?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" />
+</a>
+
+<a href="mailto:anusariramindi@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile! 👋
+
+*Building, learning and growing one step at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" />
+
+</div>
